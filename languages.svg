@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 66.871%;
+  width: 66.345%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 10.846%;
+  width: 10.773%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 8.352%;
+  width: 8.268%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 8.052%;
+  width: 7.971%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 5.597%;
+  width: 6.363%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 0.283%;
+  width: 0.280%;
 " class="progress-item"></span>
 </span>
 </div>
@@ -170,7 +170,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">66.87%</span>
+  <span class="percent">66.35%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -186,7 +186,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">10.85%</span>
+  <span class="percent">10.77%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -202,7 +202,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">8.35%</span>
+  <span class="percent">8.27%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -218,7 +218,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">8.05%</span>
+  <span class="percent">7.97%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -234,7 +234,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">5.60%</span>
+  <span class="percent">6.36%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
